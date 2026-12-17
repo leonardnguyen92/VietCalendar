@@ -1,0 +1,40 @@
+# IntelliJ IDEA files
+.idea/
+*.iml
+out/
+gen/
+
+# VSCode IDEA
+settings.json
+
+# Maven/Gradle build folders
+target/
+*.jar
+*.war
+build/
+
+# Log files
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Spring profile local
+application-local.yml
+application-local.properties
+
+# Docker
+docker-compose.override.yml
+
+# Temp
+*.tmp
+*.swp
